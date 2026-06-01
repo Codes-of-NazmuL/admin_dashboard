@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Outlet, useNavigate, NavLink, useLocation } from 'react-router-dom';
-import { LayoutDashboard, Users, Megaphone, LogOut, GraduationCap, FileText, Settings, Calendar, ClipboardList, MessageSquare } from 'lucide-react';
+import { LayoutDashboard, Users, Megaphone, LogOut, GraduationCap, FileText, Settings, Calendar, ClipboardList, MessageSquare, Terminal } from 'lucide-react';
 import { fetchAPI } from '../api';
 
 export default function DashboardLayout() {
@@ -47,6 +47,7 @@ export default function DashboardLayout() {
       case '/dashboard/exam-seats': return 'Exam Seat Plans';
       case '/dashboard/results': return 'Manage Results';
       case '/dashboard/chat-groups': return 'Chat Groups';
+      case '/dashboard/logs': return 'Server Logs';
       default: return 'Dashboard';
     }
   };
@@ -62,7 +63,7 @@ export default function DashboardLayout() {
       {/* Sidebar */}
       <div style={{ width: '260px', backgroundColor: 'white', borderRight: '1px solid var(--border-color)', display: 'flex', flexDirection: 'column', padding: '24px 16px', zIndex: 10 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '32px', padding: '0 8px' }}>
-          <img src="/images/tpi.png" alt="TPI Logo" style={{ width: '32px', height: '32px' }} />
+          <img src="/images/tpi_logo.png" alt="TPI Logo" style={{ width: '32px', height: '32px' }} />
           <h2 style={{ fontSize: '18px', fontWeight: '700', color: 'var(--text-main)', letterSpacing: '-0.02em', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>TPI Dashboard</h2>
         </div>
 
@@ -92,6 +93,7 @@ export default function DashboardLayout() {
           {userRole === 'ADMIN' && (
             <>
               <p style={{ fontSize: '11px', fontWeight: '600', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', padding: '16px 8px 4px 8px' }}>System</p>
+              <NavLink to="/dashboard/logs" className={({ isActive }) => `sidebar-nav-item ${isActive ? 'active' : ''}`}><Terminal size={18} /> Server Logs</NavLink>
               <NavLink to="/dashboard/settings" className={({ isActive }) => `sidebar-nav-item ${isActive ? 'active' : ''}`}><Settings size={18} /> Settings</NavLink>
             </>
           )}

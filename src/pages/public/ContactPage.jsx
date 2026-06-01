@@ -150,8 +150,8 @@ export default function ContactPage() {
           </Reveal>
           <Reveal delay={80} style={{ marginBottom: '5rem' }}>
             <MagneticCard style={{ padding: '2rem', display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'center' }}>
-              <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                <Users size={22} color="var(--p-muted)" strokeWidth={1.5} />
+              <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', overflow: 'hidden', flexShrink: 0 }}>
+                <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7fa6781c75fe44758cb8415e187f2f1b.jpg" alt="Md. Mosharraf Hossain" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </div>
               <div style={{ flex: 1 }}>
                 <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:'1.0625rem', fontWeight:700, color:'var(--p-text)', letterSpacing:'-0.01em' }}>Md. Mosharraf Hossain</div>

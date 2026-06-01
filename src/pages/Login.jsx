@@ -16,7 +16,7 @@ export default function Login() {
     setError('');
     
     try {
-      const res = await fetch('http://127.0.0.1:3000/api/auth/login', {
+      const res = await fetch('/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password }),
@@ -25,9 +25,9 @@ export default function Login() {
       
       if (!res.ok) throw new Error(data.error || 'Login failed');
       
-      // Verify Admin or other authorized roles
-      const profileRes = await fetch('http://127.0.0.1:3000/api/users/me', {
-        headers: { 'Authorization': `Bearer ${data.token}` }
+      // Fetch user profile to see role
+      const profileRes = await fetch('/api/users/me', {
+        headers: { Authorization: `Bearer ${data.token}` }
       });
       
       // Check if not JSON (e.g. 404 HTML)
@@ -56,7 +56,7 @@ export default function Login() {
       <div style={{ flex: 1, background: 'url(/images/Slider_one.jpg) center/cover', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', inset: 0, backgroundColor: 'rgba(15, 23, 42, 0.85)' }}></div>
         <div style={{ position: 'relative', zIndex: 10, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '64px', height: '100%', color: 'white' }}>
-          <img src="/images/tpi.png" alt="TPI Logo" style={{ width: '80px', height: '80px', marginBottom: '24px' }} />
+          <img src="/images/tpi_logo.png" alt="TPI Logo" style={{ width: '80px', height: '80px', marginBottom: '24px' }} />
           <h1 style={{ fontSize: '48px', fontWeight: '700', marginBottom: '16px', letterSpacing: '-0.02em' }}>Tangail Polytechnic Institute</h1>
           <p style={{ fontSize: '18px', color: '#cbd5e1', maxWidth: '400px', lineHeight: '1.6' }}>
             Enterprise administration portal. Manage users, monitor system metrics, and control platform settings securely.

@@ -1,0 +1,1275 @@
+{
+  "faculty": [
+    {
+      "id": "faculty-1-0",
+      "name": "মোঃ হাসান তারেক",
+      "designation": "চিফ ইন্সট্রাক্টর(নন-টেক)",
+      "department": "নন-টেক",
+      "email": "hasantareq509@gmail.com",
+      "mobile": "০১৭১৭৬২৮৩১৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/4ad28a5b4f4c4f22a00ef538204c4466.jpg"
+    },
+    {
+      "id": "faculty-1-1",
+      "name": "ফারহানা খানম",
+      "designation": "ইন্সট্রাক্টর (গণিত)",
+      "department": "নন-টেক",
+      "email": "fk772227248@gmail.com",
+      "mobile": "০১৭৭২২২৭২৪৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/f311d83e9654455299e400c711b85acb.jpg"
+    },
+    {
+      "id": "faculty-1-2",
+      "name": "কনকেন্দু ভৌমিক",
+      "designation": "চীফ ইন্সট্রাক্টর(নন-টেক)",
+      "department": "নন-টেক",
+      "email": "kanak2678@gmail.com",
+      "mobile": "০১৭১৫৩০৫৩০৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/4578cc92dd7f4f178cb8cf6f0b74c173.jpg"
+    },
+    {
+      "id": "faculty-1-3",
+      "name": "শরীফা খাতুন",
+      "designation": "ইন্সট্রাক্টর (নন-টেক)",
+      "department": "নন-টেক",
+      "email": "sharifa.amc96@gmail.com",
+      "mobile": "০১৭২৭৩৮৫৮০৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e18e83ef4d6f4d88beda9bfaa428b153.jpg"
+    },
+    {
+      "id": "faculty-1-4",
+      "name": "শবনম মোস্তারী",
+      "designation": "ইন্সট্রাক্টর (নন-টেক)",
+      "department": "নন-টেক",
+      "email": "",
+      "mobile": "+৮৮০১৭১২৬৭০০৭৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/1f686631dce64405b960e80700f9d1e3.jpg"
+    },
+    {
+      "id": "faculty-1-5",
+      "name": "মো: মেহেদী হাসান",
+      "designation": "ইন্সট্রাক্টর (হিসাববিজ্ঞান)",
+      "department": "নন-টেক",
+      "email": "mehadihasan_1971@yahoo.com",
+      "mobile": "০১৭৮৩৯৬৭৩৬২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/250f3778a144470fbfa8407973d7e8a0.jpg"
+    },
+    {
+      "id": "faculty-1-6",
+      "name": "রাসেল রানা",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (ইংরেজি)",
+      "department": "নন-টেক",
+      "email": "raselrana2007@gmail.com",
+      "mobile": "০১৯২৯৬৯৮৯৩৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/87b878b0fe5c4608a4d099ae8535dd6b.jpg"
+    },
+    {
+      "id": "faculty-1-7",
+      "name": "মো: নাদিম হোসেন",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (নন-টেক)",
+      "department": "নন-টেক",
+      "email": "nadimhossain1588@gmail.com",
+      "mobile": "০১৭৬৬৩৮৮৩০৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/8993e211180d431aafd2db12ac383f08.jpg"
+    },
+    {
+      "id": "faculty-1-8",
+      "name": "দেবাশীষ ঘোষ",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (হিসাববিজ্ঞান)",
+      "department": "নন-টেক",
+      "email": "debasishghosh38nontech@gmail.com",
+      "mobile": "০১৫৭১৭২১৭৯০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/c42f9e2d844f46b29f8e59f7792750c6.jpg"
+    },
+    {
+      "id": "faculty-1-9",
+      "name": "মোঃ শহিদুল ইসলাম খান",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (রসায়ন)",
+      "department": "নন-টেক",
+      "email": "shahidulex3@gmail.com",
+      "mobile": "০১৫১৫৬১১৩২৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5f31627698dc47b69e05f5f5cbd6cd2a.jpg"
+    },
+    {
+      "id": "faculty-2-0",
+      "name": "পাপিয়া আক্তার",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (গণিত)",
+      "department": "নন-টেক",
+      "email": "",
+      "mobile": "০১৭৪৭২৫৯৫৩৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/f8998e9a5f9041c98bb364066b6931cb.jpg"
+    },
+    {
+      "id": "faculty-2-1",
+      "name": "মো: শাহজালাল",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (রসায়ন)",
+      "department": "নন-টেক",
+      "email": "",
+      "mobile": "০১৭৩৩৯৬২১২৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/dadc306b2e8943d3b2a2c0c291f5fa5e.jpg"
+    },
+    {
+      "id": "faculty-2-2",
+      "name": "মোঃ নাসির উদ্দিন",
+      "designation": "ফিজিক্যাল এডুকেশন ইনস্ট্রাক্টর",
+      "department": "নন-টেক",
+      "email": "nasiruddin8250@gmail.com",
+      "mobile": "০১৯১৫০৯৮২৫০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d3e90b15b109427899d0ee843c2398fa.jpg"
+    },
+    {
+      "id": "faculty-2-3",
+      "name": "মো: শাকিল হোসেন",
+      "designation": "ল্যাব সহকারী (বিজ্ঞান)",
+      "department": "নন-টেক",
+      "email": "",
+      "mobile": "০১৫৬৭৯৬৬০০৪",
+      "image": ""
+    },
+    {
+      "id": "faculty-2-4",
+      "name": "মোঃ আনোয়ার হোসেন",
+      "designation": "ল্যাব সহকারী",
+      "department": "নন-টেক",
+      "email": "mdanwarsirajlab@gmail.com",
+      "mobile": "০১৭৪১৩২৭৮১৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/3536362d908c4f0e8842216d99c0aa26.jpg"
+    },
+    {
+      "id": "faculty-2-5",
+      "name": "শামীম আল মামুন",
+      "designation": "ক্রাফ্ট ইনসট্রাক্টর (টি.আর)",
+      "department": "নন-টেক",
+      "email": "shamimchemistb11@gmail.com",
+      "mobile": "০১৫২১২৩৮৫৬০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/57dca8da76f149cf8a1cca684ec779e4.jpg"
+    },
+    {
+      "id": "faculty-2-6",
+      "name": "মাহমুদা সুলতানা",
+      "designation": "ইন্সট্রাক্টর ( মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "mahmudasultana7@gmail.com",
+      "mobile": "০১৭১৪৩৪৯৯৭৩",
+      "image": ""
+    },
+    {
+      "id": "faculty-2-7",
+      "name": "আবদুর রহমান",
+      "designation": "ওয়ার্কশপ সুপার (মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "rahman9332@gmail.com",
+      "mobile": "০১৭৫১২৩৯৩৩২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/281032b96d9d4d7bb5e2a40bb1acc4fe.jpg"
+    },
+    {
+      "id": "faculty-2-8",
+      "name": "আরিফুল ইসলাম",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক/মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "ai71106890@gmail.com",
+      "mobile": "০১৩১৬৪০১৬৬১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/83f12a23fb0b4014abc37b23a1dec824.jpg"
+    },
+    {
+      "id": "faculty-2-9",
+      "name": "মো:শিমুল",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক/মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "simulmec1996@gmail.com",
+      "mobile": "০১৬৪৮৪২৭৭২৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/c3ff7560d42747018eec85f47e2c0332.jpg"
+    },
+    {
+      "id": "faculty-3-0",
+      "name": "প্রকৌশলী জনাব আল- আমিন",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক/মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "alamin119977@gmail.com",
+      "mobile": "০১৯৫৫৪৯৬১৯২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/59ab0f35c4904ead8e83569e2000e5bd.jpg"
+    },
+    {
+      "id": "faculty-3-1",
+      "name": "হাবিবুর রহমান",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক/মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "habibtowhid111@gmail.com",
+      "mobile": "০১৭১৬৭৭৭০২২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b499013d43624a43815fb2b0b1f3c7d3.jpg"
+    },
+    {
+      "id": "faculty-3-2",
+      "name": "মো: আল আমীন",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক/মেকানিক্যাল)",
+      "department": "মেকানিক্যাল",
+      "email": "alaminmce992@gmail.com",
+      "mobile": "০১৭৬২২৫৫৩০৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/93d04bf83fbf414fbbff650237d12a04.jpg"
+    },
+    {
+      "id": "faculty-3-3",
+      "name": "মোঃ সোলায়মান হোসেন",
+      "designation": "ক্রাফট ইন্সট্রাক্টর",
+      "department": "মেকানিক্যাল",
+      "email": "solayman1278@gmail.com",
+      "mobile": "০১৭৪১১২৯৮০৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a08b7ad6b5144ed99353ef18351d30bf.jpg"
+    },
+    {
+      "id": "faculty-3-4",
+      "name": "মোঃ শামিম হোসাইন",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর",
+      "department": "মেকানিক্যাল",
+      "email": "",
+      "mobile": "০১৭৩৭৭২৭৮৬৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/fce56c44e18d4db9ac9ecd714f95ba79.jpg"
+    },
+    {
+      "id": "faculty-3-5",
+      "name": "মাহমুদা সুলতানা",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর(টিআর)",
+      "department": "মেকানিক্যাল",
+      "email": "",
+      "mobile": "০১৭১৮৮৬১২৫৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/fc5625464002414394231f8cd972774e.jpg"
+    },
+    {
+      "id": "faculty-3-6",
+      "name": "মোঃ ফিরোজ মিঞা",
+      "designation": "ক্রাফট ইন্সট্রাক্টর টিআর মেকানিক্যাল",
+      "department": "মেকানিক্যাল",
+      "email": "craftinstpi@gmail.com",
+      "mobile": "০১৭১০১৭৪৭৭৫",
+      "image": ""
+    },
+    {
+      "id": "faculty-3-7",
+      "name": "মোঃ রুবেল রানা",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টিআর), মেকানিক্যাল",
+      "department": "মেকানিক্যাল",
+      "email": "tuhinchemistb11@gmail.com",
+      "mobile": "০১৭৫৩৩৬৪১৮৩",
+      "image": ""
+    },
+    {
+      "id": "faculty-3-8",
+      "name": "শেখ তাসনান শিবলী",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ)",
+      "department": "মেকানিক্যাল",
+      "email": "",
+      "mobile": "০১৭০৭৩০২৬৬৩",
+      "image": ""
+    },
+    {
+      "id": "faculty-3-9",
+      "name": "মো:আতোয়ার রহমান",
+      "designation": "ইন্সট্রাক্টর (টেক-ইলেকট্রনিক্স)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "adidia1987@gmail.com",
+      "mobile": "০১৭১৬৪৪৯৬৫৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/94b63a06b4794496b9d3a97ddf2f081c.jpg"
+    },
+    {
+      "id": "faculty-4-0",
+      "name": "রাকিবুল ইসলাম",
+      "designation": "ইন্সট্রাক্টর(টেক)ইলেকট্রনিক্স",
+      "department": "ইলেকট্রনিক্স",
+      "email": "rakibulislam.10.ruet@gmail.com",
+      "mobile": "০১৫২১১১৯৮৭০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/1ce9f6129e444912ab13fa6b4aa17368.jpg"
+    },
+    {
+      "id": "faculty-4-1",
+      "name": "শেখ শোয়াইব আহমেদ সজীব",
+      "designation": "ইন্সট্রাক্টর (টেক/ইলেকট্রনিক্স)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "",
+      "mobile": "০১৯৬৫০৩০৯১৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/f36da4925fdf483b9da492baec6c4f49.jpg"
+    },
+    {
+      "id": "faculty-4-2",
+      "name": "বুলবুল আহম্মেদ",
+      "designation": "ওয়ার্কসপ সুপার",
+      "department": "ইলেকট্রনিক্স",
+      "email": "",
+      "mobile": "০১৫২১৪৭৯২১৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b07231adebf44f04af52b70bb12aec3c.jpg"
+    },
+    {
+      "id": "faculty-4-3",
+      "name": "জাহিদ রানা",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর",
+      "department": "ইলেকট্রনিক্স",
+      "email": "jahidrana1985@gmail.com",
+      "mobile": "০১৭১৭১৬৯০৭৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/beec4b03ac9d46b5af31b76705cdac55.jpg"
+    },
+    {
+      "id": "faculty-4-4",
+      "name": "দূর্গা সরকার",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর",
+      "department": "ইলেকট্রনিক্স",
+      "email": "durga.jit@gmail.com",
+      "mobile": "০১৬৮৩০০৪৭১৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/56a0bc127bb34b7595c7d8e0284ed6ab.jpeg"
+    },
+    {
+      "id": "faculty-4-5",
+      "name": "মো: ইমরান হোসেন",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেক্ট্রনিক্স)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "rcemran@gmail.com",
+      "mobile": "০১৭৬১৩৫৬৭৬৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a2cdbabad99044068bac2a530d8996ee.jpg"
+    },
+    {
+      "id": "faculty-4-6",
+      "name": "সাবির ফয়সাল",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেক্ট্রনিক্স)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "sabirfaisal02@gmail.com",
+      "mobile": "০১৮৩৩২১২৯৭৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/993d629ca40147619c8981ef85a3179e.jpg"
+    },
+    {
+      "id": "faculty-4-7",
+      "name": "সোলায়মান",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেক্ট্রনিক্স)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "solaiman3e@gmail.com",
+      "mobile": "০১৫১৮৩৫৫৪৬০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/8e47104efc90431f85067c851c7937ad.jpg"
+    },
+    {
+      "id": "faculty-4-8",
+      "name": "সাকিবুল হাসান",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "shakibulhasan199301@gmail.com",
+      "mobile": "০১৭৪২৬৪২০০১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/2a32d4da285244599012dbda9195447b.jpg"
+    },
+    {
+      "id": "faculty-4-9",
+      "name": "মো: নাঈম হোসেন",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর(সপ)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "nayeem13051@gmail.com",
+      "mobile": "০১৬৩৫৩২৭০৪৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ebab77c71b02467d9bdef6573861627d.jpg"
+    },
+    {
+      "id": "faculty-5-0",
+      "name": "নাসরিন আক্তার",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "nasrinakter738338280@gmail.com",
+      "mobile": "০১৭৩৮৩৩৮২৮০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e925a5e1b6554093bdc3f7f7214bfa50.jpg"
+    },
+    {
+      "id": "faculty-5-1",
+      "name": "জহিরূল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (টি আর)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "zislamtpi@gmail.com",
+      "mobile": "০১৭১২০৬০৬০১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d960dc3b3b884bd195d4cda3b639bfe9.jpg"
+    },
+    {
+      "id": "faculty-5-2",
+      "name": "অপূর্ব কুমার সরকার",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "apurba.sarker.aust@gmail.com",
+      "mobile": "০১৭০৯৩৭০৮৮২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/84145deb5a6f4d02b0232c201b89bc8a.jpg"
+    },
+    {
+      "id": "faculty-5-3",
+      "name": "মো: শরিফুল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "shariful11795@gmail.com",
+      "mobile": "০১৭১৩৯৯০১২৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ece55e1514aa4871b8063dfeb9269333.jpg"
+    },
+    {
+      "id": "faculty-5-4",
+      "name": "মোছাঃ আকিদা আফরোজ",
+      "designation": "ইনস্ট্রাক্টর (টেক)",
+      "department": "কন্সট্রাকশন",
+      "email": "akidanipu@gmail.com",
+      "mobile": "০১৭৫১২৬১৮৮৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b48a6369d3504829b0a4f538708ec628.jpg"
+    },
+    {
+      "id": "faculty-5-5",
+      "name": "আরিফ",
+      "designation": "ওয়ার্কসপ সুপার(কন্সট্রাকশন)",
+      "department": "কন্সট্রাকশন",
+      "email": "civilarif2062@gmail.com",
+      "mobile": "০১৭২৫০৬২৭১০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/3d4ef992ec76432984ddd2e9a653e2f0.jpg"
+    },
+    {
+      "id": "faculty-5-6",
+      "name": "সালেহা আক্তার",
+      "designation": "ইন্সট্রাক্টর",
+      "department": "কন্সট্রাকশন",
+      "email": "polyce67@gmail.com",
+      "mobile": "০১৫২১১২১৩৩৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/51f55d237d9a4c38b357f80d2dbfad25.jpg"
+    },
+    {
+      "id": "faculty-5-7",
+      "name": "মরিয়ম আক্তার",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক)",
+      "department": "কন্সট্রাকশন",
+      "email": "moriamakter456@gmail.com",
+      "mobile": "০১৯৩৫২৬৫৫৯৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5a0d6e361c2c493abc31221d2a5d6f49.jpg"
+    },
+    {
+      "id": "faculty-5-8",
+      "name": "মীম আক্তার",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক)",
+      "department": "কন্সট্রাকশন",
+      "email": "urmi.rahman2714@gmail.com",
+      "mobile": "০১৬৩৭০৫২৭২৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d5f1f26e7f7a486db2273cfdf3e9a207.jpg"
+    },
+    {
+      "id": "faculty-5-9",
+      "name": "মো: আশরাফুল ইসলাম",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক)",
+      "department": "কন্সট্রাকশন",
+      "email": "ashrafulcivil907@gmail.com",
+      "mobile": "০১৭৬৭২২১৪৩৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e983dfc9c5914415a793a106d0158ca2.jpg"
+    },
+    {
+      "id": "faculty-6-0",
+      "name": "আল-আমিন",
+      "designation": "জুনিয়র ইন্সট্রাক্টর (টেক)",
+      "department": "কন্সট্রাকশন",
+      "email": "personalalamin@gmail.com",
+      "mobile": "০১৭৬০৭১০৩০৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d04bf5827348404c9f38323cff56d50e.jpg"
+    },
+    {
+      "id": "faculty-6-1",
+      "name": "মো: ফিরোজ আল মামুন",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "কন্সট্রাকশন",
+      "email": "ferozmamun79@gmail.com",
+      "mobile": "০১৭৩৫৯২০৯৪৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/6de3ba16aa244934a5aab17ab6f2897d.png"
+    },
+    {
+      "id": "faculty-6-2",
+      "name": "মোঃ আমিনুর রহমান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(টিআর)",
+      "department": "কন্সট্রাকশন",
+      "email": "aminurrahmanbd1991@gmail.com",
+      "mobile": "০১৭৭০০৯৩২১৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7cf85ebfc23d4003b8b5bddb6e9ba71f.jpg"
+    },
+    {
+      "id": "faculty-6-3",
+      "name": "শাকিলা সুলতানা",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "কন্সট্রাকশন",
+      "email": "sakilasultana265@gmail.com",
+      "mobile": "০১৭২৩৩৭৭৩৭৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/382fcbb7d280489ca5bf221e886989b2.jpg"
+    },
+    {
+      "id": "faculty-6-4",
+      "name": "মো: রফিকুল ইসলাম",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "কন্সট্রাকশন",
+      "email": "mdrafiqulislamimon@gmail.com",
+      "mobile": "০১৭৩২৬৮৬৮৩৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/78448bbdcd8c479e8954caeeb00b248b.jpg"
+    },
+    {
+      "id": "faculty-6-5",
+      "name": "মো:তৌহিদুল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাকটর (সপ)",
+      "department": "কন্সট্রাকশন",
+      "email": "ai01907931869@gmail.com",
+      "mobile": "০১৯০৭৯৩১৮৬৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a812cb562a5f47a9b9b7b6d3e926e755.jpg"
+    },
+    {
+      "id": "faculty-6-6",
+      "name": "মোঃ কামরুজ্জামান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "কন্সট্রাকশন",
+      "email": "sohelcu05@gmail.com",
+      "mobile": "০১৭২৯৮৬২৮৮৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e5ae9d91cde14cf4bde601d019832a0d.jpg"
+    },
+    {
+      "id": "faculty-6-7",
+      "name": "মোঃ রাজিব হোসাইন",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টি/আর)",
+      "department": "কন্সট্রাকশন",
+      "email": "razibhossain2012@gmail.com",
+      "mobile": "০১৯৪৫২৫৮১৬৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/96738c13f11c4f1aa6b065442c018df4.jpg"
+    },
+    {
+      "id": "faculty-6-8",
+      "name": "মোহাম্মদ আজগর আলী",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টিআর)",
+      "department": "কন্সট্রাকশন",
+      "email": "azgar175908@gmail.com",
+      "mobile": "০১৭৬০৪৯৮৩৮৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/48afcca30f63425ea5090d4d9e23b840.jpg"
+    },
+    {
+      "id": "faculty-6-9",
+      "name": "মোঃ শরিফুল ইসলাম",
+      "designation": "চিফ ইন্সট্রাক্টর (টেক/সিভিল)",
+      "department": "সিভিল",
+      "email": "sunif8888@gmail.com",
+      "mobile": "০১৭১৬৩১৯৬৫২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/8c16575ee6f94811a78777d9c5d5d82c.jpg"
+    },
+    {
+      "id": "faculty-7-0",
+      "name": "মো: মনিরুজ্জামান",
+      "designation": "ইন্সট্রাক্টর (টেক)",
+      "department": "সিভিল",
+      "email": "monirp53@gmail.com",
+      "mobile": "০১৭৩৫৪৪৯০৮৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a850b05be3284a0f9c20297db477cec8.jpg"
+    },
+    {
+      "id": "faculty-7-1",
+      "name": "নাজমুল হাসান",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ সিভিল)",
+      "department": "সিভিল",
+      "email": "nazmul4959@gmail.com",
+      "mobile": "০১৬২১২৫০০৩৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/61f01ef197c44da289bb0aba4f6e23d1.jpg"
+    },
+    {
+      "id": "faculty-7-2",
+      "name": "মো: আসলাম খান",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ সিভিল)",
+      "department": "সিভিল",
+      "email": "makhan233088@gmail.com",
+      "mobile": "০১৭৬৩৩১৯৯৫২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7ca67cc4f3a94bb09c76ee6ea52b96c7.jpg"
+    },
+    {
+      "id": "faculty-7-3",
+      "name": "মো: শাহাদৎ হোসেন",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ সিভিল)",
+      "department": "সিভিল",
+      "email": "shahadat785209@gmail.com",
+      "mobile": "০১৭৩৮০৩৪১৫৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/660ecf6df3c443a883c6b0f752c47880.jpg"
+    },
+    {
+      "id": "faculty-7-4",
+      "name": "মো: সেতাব আলী",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ সিভিল)",
+      "department": "সিভিল",
+      "email": "fahim38989@gmail.com",
+      "mobile": "০১৭৪৭৭৩৮৯৮৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/cda912c6433a444eb7cdacdd100841c7.jpg"
+    },
+    {
+      "id": "faculty-7-5",
+      "name": "উজ্জ্বল চন্দ্র বিশ্বাস",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ), সিভিল",
+      "department": "সিভিল",
+      "email": "ar004rahaman@gmail.com",
+      "mobile": "০১৮৩৭০৩৮৫৬৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e45f15b53a2b47d4985e9e94d30ea665.jpg"
+    },
+    {
+      "id": "faculty-7-6",
+      "name": "মাইমুনা আক্তার",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ), সিভিল",
+      "department": "সিভিল",
+      "email": "maimunaakter822@gmail.com",
+      "mobile": "০১৩০৩৯৪০৭৭৫",
+      "image": ""
+    },
+    {
+      "id": "faculty-7-7",
+      "name": "মোঃ সাইদুর রহমান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ), সিভিল",
+      "department": "সিভিল",
+      "email": "sayedurr09@gmail.com",
+      "mobile": "০১৭৩২৪১২২৪৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/162b379e8c504a479e7af34bf21057bf.jpg"
+    },
+    {
+      "id": "faculty-7-8",
+      "name": "মোঃসোহেল রানা",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ), সিভিল",
+      "department": "সিভিল",
+      "email": "mdsohelr22@gmail.com",
+      "mobile": "০১৭৩৮৭৩৪১০৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5a0e77f4fa604d0381248ee953de85f4.jpg"
+    },
+    {
+      "id": "faculty-7-9",
+      "name": "মোঃ সানজিদ আহমেদ",
+      "designation": "ক্রাফট ইন্সট্রাক্টর ( টিআর), সিভিল",
+      "department": "সিভিল",
+      "email": "sanjidahmed909@gmail.com",
+      "mobile": "০১৭৪৭৮৫৩৬১১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/3e8595e53eac4b8088824e94dfe933b0.jpg"
+    },
+    {
+      "id": "faculty-8-0",
+      "name": "কার্নিস",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(টি/আর), সিভিল",
+      "department": "সিভিল",
+      "email": "karnisf256@gmail.com",
+      "mobile": "০১৮৬৪৩৮২৪১৭",
+      "image": ""
+    },
+    {
+      "id": "faculty-8-1",
+      "name": "সিফাত জাহান",
+      "designation": "ক্রাফট ইন্সট্রাকটর(টি. আর), সিভিল",
+      "department": "সিভিল",
+      "email": "sifat.jahan12@gmail.com",
+      "mobile": "০১৮৬৫৩৫৮২১৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/686a8cb54761477fbdbb462986bf3e5e.jpg"
+    },
+    {
+      "id": "faculty-8-2",
+      "name": "সোহানুর রহমান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(সপ), সিভিল",
+      "department": "সিভিল",
+      "email": "shohanurr739@gmail.com",
+      "mobile": "০১৩১০৪২৩৪৪৯",
+      "image": ""
+    },
+    {
+      "id": "faculty-8-3",
+      "name": "মো: মনিরুজ্জামান",
+      "designation": "ওয়ার্কশপ সুপার (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "maniru33aman2006@gmail.com",
+      "mobile": "০১৭১৬০১৪০১৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5d486b772214485bbaa8c28bbe0ccafa.jpeg"
+    },
+    {
+      "id": "faculty-8-4",
+      "name": "মোঃ কামাল হোসেন",
+      "designation": "ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "engr.kamal.eee@gmail.com",
+      "mobile": "০১৭২৭৯৭৫৭০১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/668453fb0bd345adbb9ae32e5c34435e.jpg"
+    },
+    {
+      "id": "faculty-8-5",
+      "name": "মোঃ সাগর মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "eee.sagor.jr@gmail.com",
+      "mobile": "০১৫১৮৯০৫০৪৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ec8f0b45994b4d49b3787390b5517483.jpg"
+    },
+    {
+      "id": "faculty-8-6",
+      "name": "মো: আলফাজ",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "alfaz762172@gmail.com",
+      "mobile": "০১৩৩০৩০২০০৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/365527c1a157417bb583ffdfee1a7212.jpg"
+    },
+    {
+      "id": "faculty-8-7",
+      "name": "মোঃ আজিম মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "azimmia92@gmail.com",
+      "mobile": "০১৭৭০০০৯০০৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/2a6e5bd64d2e4c87ae5baf0fc10b17aa.jpg"
+    },
+    {
+      "id": "faculty-8-8",
+      "name": "শিশির দে",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "shishirdey2828@gmail.com",
+      "mobile": "০১৮৭১১০৪২৩৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ceebcf0d8eff43d3ad9d4965e6c16576.jpg"
+    },
+    {
+      "id": "faculty-8-9",
+      "name": "মো:সেলিম মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "md.salimmiah1178@gmail.com",
+      "mobile": "০১৬১১৩৪১১৭৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b34e18538fe645faa5a003c2debb4007.jpg"
+    },
+    {
+      "id": "faculty-9-0",
+      "name": "সানিয়া আক্তার",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "saniaakter161@gmail.com",
+      "mobile": "০১৬২৫০৯৮৪০৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/25514f4e056c4b9ca7fc1ffc0431d8a8.jpg"
+    },
+    {
+      "id": "faculty-9-1",
+      "name": "মোঃ এনায়েত হোসেন",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টিআর) ইলেকট্রিক্যাল",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "anayeth567@gmail.com",
+      "mobile": "০১৭১৪৮১৯৩০৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/48960560172a4aa59c464bfdf46b64b5.jpg"
+    },
+    {
+      "id": "faculty-9-2",
+      "name": "মোঃ দাদন মিয়া",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ) ইলেকট্রিক্যাল",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "dadunmiah73@gmail.com",
+      "mobile": "০১৮৪০১৪১৮৬০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b6591e3ecab64e0dbd7ca14474a74bd6.jpg"
+    },
+    {
+      "id": "faculty-9-3",
+      "name": "খন্দকার নুরুজ্জামান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টিআর) আরএসি",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "kmannan22@gmail.com",
+      "mobile": "০১৭১৪২৫৫৮৩৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d5477bd8397145a78988988ec87d0a1a.jpg"
+    },
+    {
+      "id": "faculty-9-4",
+      "name": "মোঃমাকছুদুর রহমান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "maksud4191@gmail.com",
+      "mobile": "০১৭৩০৮৫৪৮৮৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d6d0d643e1fd4dd2b061f5088c4aeb98.jpg"
+    },
+    {
+      "id": "faculty-9-5",
+      "name": "মোঃজাহিদুল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)ইলেকট্রিক্যাল",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "jahedulte11@gmail.com",
+      "mobile": "০১৬৭৩৪৪০৫৫৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/3fdc89ad591b4b96a752fb2f487e85a9.jpg"
+    },
+    {
+      "id": "faculty-9-6",
+      "name": "মোঃ জহিরুল ইসলাম ইমন",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ),ইলেকট্রিক্যাল",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "esrmimon12@gmail.com",
+      "mobile": "০১৭৫৭৩৩৪৩৬৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/cae6f71d3d064aea9c2e99f10b312c3e.jpg"
+    },
+    {
+      "id": "faculty-9-7",
+      "name": "মুকিতু মাহমুদ",
+      "designation": "ইনস্ট্রাক্টর (টেক) টেলিকমিউনিকেশন",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "mukitmahmud9@gmail.com",
+      "mobile": "০১৫৫৪৯০৭৪২৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5a8c8a61086a4a18ad214fa9449d97a1.jpg"
+    },
+    {
+      "id": "faculty-9-8",
+      "name": "প্রকৌশলী সৈয়দ মাহবুব আলম",
+      "designation": "চীফ ইনস্ট্রাক্টর (টেক) টেলিকমিউনিকেশন",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "symahbubduet@gmail.com",
+      "mobile": "+৮৮০১৭১১৫৮৩৯৯২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/09e680eff179481c8efdb61df6a74810.jpg"
+    },
+    {
+      "id": "faculty-9-9",
+      "name": "লিমন হালদার",
+      "designation": "ইনস্ট্রাক্টর (টেক)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "limon.ece@gmail.com",
+      "mobile": "০১৭২৫০০০০৪৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/8246261118014994b2bbc4f02ce945af.jpeg"
+    },
+    {
+      "id": "faculty-10-0",
+      "name": "মোঃ সুমন খান",
+      "designation": "ইনস্ট্রাক্টর (টেক)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "khanshumon@gmail.com",
+      "mobile": "০১৭১৬৩৮৯৭৯১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/fcc6eaa94e6b4dcf9b901b955e6c8cd2.jpg"
+    },
+    {
+      "id": "faculty-10-1",
+      "name": "নাফিজ আহমেদ",
+      "designation": "ইনস্ট্রাক্টর",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "nafiz.ict@gmail.com",
+      "mobile": "০১৭১৭৩২০২১৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ab1a3b93ea7c4125bc79dd4d00746678.jpg"
+    },
+    {
+      "id": "faculty-10-2",
+      "name": "মোঃ রকিব আহসান",
+      "designation": "ইনস্ট্রাক্টর",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "rokibahsanbd15@gmail.com",
+      "mobile": "০১৭১৬৮০০৫৪৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/01b10bda7cc3477d9139e53f9fc0c2d0.jpeg"
+    },
+    {
+      "id": "faculty-10-3",
+      "name": "মোঃ আমিনুল ইসলাম",
+      "designation": "জনিয়র ইনস্ট্রাক্টর (টেক)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "aminul.tce@gmail.com",
+      "mobile": "০১৭৬৬৪২১৯১০",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a7bdd899e3244ff0b654fbacd94cb233.jpg"
+    },
+    {
+      "id": "faculty-10-4",
+      "name": "আতিয়া সুলতানা",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "atiasultana715@gmail.com",
+      "mobile": "০১৭৫৭৯১৮৭১৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5f87955531814a1fb0186f52827d44a1.jpg"
+    },
+    {
+      "id": "faculty-10-5",
+      "name": "মোঃ রাসেল মাহমুদ",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "rashelmahmud95@gmail.com",
+      "mobile": "০১৬৮৩৪৯৩৭৯৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/00054d2960ef4f048c96c848a201f08d.jpg"
+    },
+    {
+      "id": "faculty-10-6",
+      "name": "মোসাঃ সাথী",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "saathi.eee@gmail.com",
+      "mobile": "০১৫১৮৩৩১১৭২",
+      "image": ""
+    },
+    {
+      "id": "faculty-10-7",
+      "name": "সোহেল রানা",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "sohelrana011291@gmail.com",
+      "mobile": "০১৭১৮৭৮৩৪৭৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/36e78ae5b5ba4b8592990a555eb5c0c5.jpg"
+    },
+    {
+      "id": "faculty-10-8",
+      "name": "সবুজ চন্দ্র রায়",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "roysabujbd09@gmail.com",
+      "mobile": "",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7c37d4e497ef4f7c851268199704608b.jpg"
+    },
+    {
+      "id": "faculty-10-9",
+      "name": "শামীম ইকবাল",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/টেলিকমিউনিকেশন)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "shamimtpi73@gmail.com",
+      "mobile": "০১৭৬৮৪৭৩৪৯৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/019f22dcb67546d194c1801ac5c0fce9.jpg"
+    },
+    {
+      "id": "faculty-11-0",
+      "name": "আঃ হাই",
+      "designation": "ক্লিনার",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "",
+      "mobile": "",
+      "image": ""
+    },
+    {
+      "id": "faculty-11-1",
+      "name": "মোঃ নুরুল আলম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ/ইলেকট্রিক্যাল)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "mdnalam1908@gmail.com",
+      "mobile": "০১৯১১৫৩৬৩৫৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/726c3582b557476aa609b3a1be6e6b8d.jpg"
+    },
+    {
+      "id": "faculty-11-2",
+      "name": "মরিয়ম রহমান রুপা",
+      "designation": "ক্রাফট ইন্সট্রাক্টর",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "rupa.chem02@gmail.com",
+      "mobile": "০১৭৫৯৩০৬৫৬৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/1e3c276bfe55458182e8d63f736be16d.jpg"
+    },
+    {
+      "id": "faculty-11-3",
+      "name": "মোঃ শরিফুল ইসলাম",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "sharifbcs156@gmail.com",
+      "mobile": "০১৭৪২৯৬৮৬১২",
+      "image": ""
+    },
+    {
+      "id": "faculty-11-4",
+      "name": "শুভঙ্কর দাস",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "shuvankardas482@gmail.com",
+      "mobile": "০১৭৮১৩২৪১২৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/cad30d58cc524802b5fddb09d4a05891.jpg"
+    },
+    {
+      "id": "faculty-11-5",
+      "name": "সন্তোষ কুমার কর্মকার",
+      "designation": "চিফ  ইন্সট্রাক্টর ( টেক) কম্পিউটার",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "santoshkarmaker33@gmail.com",
+      "mobile": "০১৭১৪৫১৮১৮৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ac2db3ca06574b7abe6f854672ac9a28.jpg"
+    },
+    {
+      "id": "faculty-11-6",
+      "name": "নাছির আহমেদ",
+      "designation": "চীফ ইন্সট্রাক্টর(টেক) কম্পিউটার",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "",
+      "mobile": "০১৭১২৬৭৪১৭৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/c0509dfa54334b6390c933e829761a2e.jpg"
+    },
+    {
+      "id": "faculty-11-7",
+      "name": "রুমা রাণী সরকার",
+      "designation": "ইনস্ট্রাক্টর",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "",
+      "mobile": "০১৭৭৭২২৮৮৯৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/cff8ab2bb90141d78bbc1443e8f5353f.jpg"
+    },
+    {
+      "id": "faculty-11-8",
+      "name": "মোঃ রিপন মিয়া",
+      "designation": "ইন্সট্রাক্টর(টেক) কম্পিউটার",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "smripan20202@gmail.com",
+      "mobile": "০১৮৫২৫৯৯৭৩৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ac1f00c5843e4c5ba66958be62703af4.jpg"
+    },
+    {
+      "id": "faculty-11-9",
+      "name": "রেজাউল করিম",
+      "designation": "ইন্সট্রাক্টর",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "karimmpi1985@gmail.com",
+      "mobile": "০১৭০৫৪৩২২৯৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/be62095c00fe40f097f846883201bad7.jpg"
+    },
+    {
+      "id": "faculty-12-0",
+      "name": "প্রকৌশলী জান্নাতুল ফেরদৌসী",
+      "designation": "ইন্সট্রাক্টর",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "shilpiduet@gmail.com",
+      "mobile": "০১৭১৬৮৩৬৯৩৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/4b2310bbfc094a76a9325e154997bfc3.jpg"
+    },
+    {
+      "id": "faculty-12-1",
+      "name": "শাহাদৎ হোসাইন",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ১ম শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "shahadathossainshake1@gmail.com",
+      "mobile": "০১৫৩১১৯৪৩৬৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ecefe6053de144e484974967cd7e9637.jpg"
+    },
+    {
+      "id": "faculty-12-2",
+      "name": "হাফেজ মোঃ আব্দুল কাদের",
+      "designation": "ইনস্ট্রাক্টর(টেক) কম্পিউটার",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "kader1284@gmail.com",
+      "mobile": "০১৭১৯৯২৮০২৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/55eb6eec01b54dc392e71c32b664a70e.jpg"
+    },
+    {
+      "id": "faculty-12-3",
+      "name": "এস এম আব্দুল্লাহ আল শোয়ায়েব (নিক্সন)",
+      "designation": "ইনস্ট্রাক্টর",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "nixon.cse28@gmail.com",
+      "mobile": "০১৭১৬০৯০১১৯",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/6038d923a60c4a66b054cf1be6ffaa8f.jpg"
+    },
+    {
+      "id": "faculty-12-4",
+      "name": "আবুল কালাম মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ১ম শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "kalammiah068@gmail.com",
+      "mobile": "০১৭৯৬৩৪৬৪৮৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/e28774694c3340538ef100fb8f4dab8a.jpg"
+    },
+    {
+      "id": "faculty-12-5",
+      "name": "মোঃ তারিফুল ইসলাম",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ১ম শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "tariful38diu@gmail.com",
+      "mobile": "০১৭১৪২০০৫৫৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/9c5b4bae5c304dc799de6898236d6a79.jpeg"
+    },
+    {
+      "id": "faculty-12-6",
+      "name": "সুজন মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ২য় শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "sujanduetfury@gmail.com",
+      "mobile": "০১৫৮৬৩৩৬৬১৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/824936f366724e9585125348a9ee5d65.jpeg"
+    },
+    {
+      "id": "faculty-12-7",
+      "name": "আঃ হামিদ মিয়া",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ২য় শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "abdulhamidmiah938@gmail.com",
+      "mobile": "০১৭৬৪৪৬৪৯৩৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/d72c950f523c4fd2915b00b69771867e.jpg"
+    },
+    {
+      "id": "faculty-12-8",
+      "name": "টুম্পা মনি",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/কম্পিউটার ) / ২য় শিফট",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "tumpamony21@gmail.com",
+      "mobile": "০১৬২৬৮৪৪৯৫৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5d2f03c633034abb8cd576aeea6ad2e1.JPG"
+    },
+    {
+      "id": "faculty-12-9",
+      "name": "শরাফত আলী",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টি.আর)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "sarafatali554343@gmail.com",
+      "mobile": "০১৭১৬৫৫৪৩৪৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ec744b3ed49649b9af4a47c1e5b697a3.jpg"
+    },
+    {
+      "id": "faculty-13-0",
+      "name": "মেরিন তানজিনা",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "merintazina58@gmail.com",
+      "mobile": "০১৭১২৫৮৪৮২৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/cdb17aa3750a4139822e1e8f36a00733.jpg"
+    },
+    {
+      "id": "faculty-13-1",
+      "name": "মোঃ শাহজালাল",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টি.আর)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "aapan19@gmail.com",
+      "mobile": "০১৭৪০১৭৪২০২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/a8cdfe86d1214e6bbc5e0130d10e9557.jpg"
+    },
+    {
+      "id": "faculty-13-2",
+      "name": "মোঃ মনিরুজ্জামান",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (টি আর)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "md.monir86@gmail.com",
+      "mobile": "০১৯১৬৩২৮৮৫৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/771ed8af200b4c068135996c9172c84c.jpg"
+    },
+    {
+      "id": "faculty-13-3",
+      "name": "নারায়ন চন্দ্র মন্ডল",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "raj.jnu07@gmail.com",
+      "mobile": "০১৯৪১৭৩৯৮৬৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/910f7902caac438980f34d02a351c825.jpg"
+    },
+    {
+      "id": "faculty-13-4",
+      "name": "আঃ হালিম",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (টি.আর)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "abdulhalim13038@gmail.com",
+      "mobile": "০১৭৫১৮১২৫৭৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/31a4a7767f68475298649e3975aef3e6.jpg"
+    },
+    {
+      "id": "faculty-13-5",
+      "name": "সুজন কুমার শীল",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (টি.আর)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "",
+      "mobile": "",
+      "image": ""
+    },
+    {
+      "id": "faculty-13-6",
+      "name": "ফারজানা ইয়াসমিন",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "farjanatnu@gmail.com",
+      "mobile": "০১৭৬৫৪৭৪৯৫৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b29dcb53442343aba8dfa1cb74f81a5c.jpg"
+    },
+    {
+      "id": "faculty-13-7",
+      "name": "তাজরীন জাহান রিপা",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "tazrinjahan76@gmail.com",
+      "mobile": "০১৭৯৫৭৯৫৫৭১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/2f8cbee74503431eae795da39e001f9f.jpg"
+    },
+    {
+      "id": "faculty-13-8",
+      "name": "মোঃ হাবিবুর রহমান",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "habiburrahman82161@gmail.com",
+      "mobile": "০১৭৬০৭৭৭০৯৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/42666aebf4d84cc6998dcd5a44ee9b77.jpg"
+    },
+    {
+      "id": "faculty-13-9",
+      "name": "সিরাজুল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (সপ)",
+      "department": "কম্পিউটার সাইন্স এন্ড টেকনোলজি",
+      "email": "engsirazulislam1759@gmail.com",
+      "mobile": "০১৯৪৬২৬১৩৯৩",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/5d21deaf89194d508c73623e4d265003.jpg"
+    },
+    {
+      "id": "faculty-14-0",
+      "name": "মোহাম্মদ তাজুল ইসলাম",
+      "designation": "চিফ ইন্সট্রাক্টর (নন-টেক)",
+      "department": "নন-টেক",
+      "email": "tazultayef@gmail.com",
+      "mobile": "০১৭১৬০৫৩৩০১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/557d66730dc84ce7b74a852d515b18dc.jpg"
+    },
+    {
+      "id": "faculty-14-1",
+      "name": "অনামিকা সাহা",
+      "designation": "ইন্সট্রাক্টর (নন-টেক)",
+      "department": "নন-টেক",
+      "email": "sahaanamika72@gmail.com",
+      "mobile": "০১৮১৬৪৬২৪৯৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/17ead5949eb246cd83975f78f75308b7.jpg"
+    },
+    {
+      "id": "faculty-14-2",
+      "name": "মনির হোসেন",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "manirhossain9999@gmail.com",
+      "mobile": "০১৭৪৬৫৭১১১৭",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/6317e93787474254b410666a1b27599d.jpg"
+    },
+    {
+      "id": "faculty-14-3",
+      "name": "হৃদয় সূত্রধর",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "ridoysutradhar247@gmail.com",
+      "mobile": "০১৭৮৪৫৪৭৪৫৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/1242d1f0531d47e6889b20c9fd86e1fd.jpg"
+    },
+    {
+      "id": "faculty-14-4",
+      "name": "মোঃ ইসলাম হোসেন",
+      "designation": "জুনিয়র ইনস্ট্রাক্টর (টেক/ইলেকট্রিক্যাল)",
+      "department": "ইলেকট্রিক্যাল",
+      "email": "",
+      "mobile": "০১৭৫৮১৪০১০৬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/b0fbbfbb4b3f4b1ebd4c15c7f59a9c5c.jpg"
+    },
+    {
+      "id": "faculty-14-5",
+      "name": "নাসিমা জামান",
+      "designation": "ড্রাফটসম্যান",
+      "department": "কন্সট্রাকশন",
+      "email": "ritabd05@yahoo.com",
+      "mobile": "০১৬৩৮২০৫৮১৪",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/48086a7cc22c4d8b87d998904bb70975.jpg"
+    },
+    {
+      "id": "faculty-14-6",
+      "name": "মোঃ আজহারুল ইসলাম",
+      "designation": "ক্রাফট ইন্সট্রাক্টর(টিআর)",
+      "department": "কন্সট্রাকশন",
+      "email": "azharulislam7596@gmail.com",
+      "mobile": "০১৮২৪৫৬৮০৪২",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/1b7d2acde63646d69e9010bc52f9eacc.jpg"
+    },
+    {
+      "id": "faculty-14-7",
+      "name": "মোঃ আব্দুল আলীম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (টিআর/ইলেকট্রনিক্স)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "mdabdulalim36@gmail.com",
+      "mobile": "০১৭২১০৮২৭৬৫",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/fa00baf3973f4fcab508d043c7b48678.jpg"
+    },
+    {
+      "id": "faculty-14-8",
+      "name": "মো: সাইফুল ইসলাম",
+      "designation": "ক্রাফট ইনস্ট্রাক্টর (টি আর)",
+      "department": "ইলেকট্রনিক্স",
+      "email": "saifuliscraft@gmail.com",
+      "mobile": "০১৭১৪৪১৩৬৮১",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/ab7e0cf8ea684911b3f8877e9d38f4ab.jpg"
+    },
+    {
+      "id": "faculty-14-9",
+      "name": "সুরাইয়া খাতুন",
+      "designation": "ক্রাফট ইন্সট্রাক্টর (সপ)",
+      "department": "টেলিকমিউনিকেশন",
+      "email": "suraya.chemistry@gmail.com",
+      "mobile": "০১৭৮০২৭১৫৯৮",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7effa96feaab4c00825765e5eb5bf997.jpg"
+    }
+  ],
+  "officers": [
+    {
+      "id": "officers-1-0",
+      "name": "মোঃ মোশাররফ হোসেন",
+      "designation": "অধ্যক্ষ",
+      "department": "Unknown",
+      "email": "tangpoly1991@gmail.com",
+      "mobile": "+৮৮০ ১৩০৯-১৩২৬৮২‬",
+      "image": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7fa6781c75fe44758cb8415e187f2f1b.jpg"
+    }
+  ]
+}

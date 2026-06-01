@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
 import { ArrowRight, Monitor, Zap, Building, HardHat, Wifi, Users, BookOpen, Award, Calendar, ExternalLink, ChevronDown } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 /* ── Reveal ─────────────────────────────────────────────────────────────────── */
 function Reveal({ children, delay = 0, direction = 'up', style = {} }) {
@@ -104,6 +105,7 @@ const DEPTS = [
   { name: 'Electrical Technology', short: 'EET', Icon: Zap, color: '#F59E0B', bg: 'rgba(245,158,11,0.08)', seats: 100, shifts: 2, labs: ['Electrical Machines Lab', 'Basic Electrical Lab', 'Electronics Lab', 'Power Lab'], desc: 'Power systems, electrical machines, industrial electronics and control systems.' },
   { name: 'Civil Technology', short: 'CT', Icon: Building, color: '#10B981', bg: 'rgba(16,185,129,0.08)', seats: 100, shifts: 2, labs: ['Surveying Lab', 'Concrete Lab', 'Soil Testing Lab', 'Drawing Room'], desc: 'Structural design, surveying, construction management and estimation.' },
   { name: 'Mechanical Technology', short: 'MT', Icon: HardHat, color: '#EF4444', bg: 'rgba(239,68,68,0.08)', seats: 100, shifts: 2, labs: ['Machine Shop', 'Welding Shop', 'Fitting Shop', 'Automotive Lab'], desc: 'Manufacturing processes, thermodynamics, machine design and maintenance.' },
+  { name: 'Electronics Technology', short: 'ET', Icon: Zap, color: '#F43F5E', bg: 'rgba(244,63,94,0.08)', seats: 50, shifts: 1, labs: ['Analog & Digital Electronics', 'Microprocessor Lab', 'Communication Systems', 'Consumer Electronics'], desc: 'Electronic circuits, digital systems, microcontrollers and communication devices.' },
   { name: 'Telecommunication Technology', short: 'TT', Icon: Wifi, color: '#8B5CF6', bg: 'rgba(139,92,246,0.08)', seats: 50, shifts: 1, labs: ['Telecom Lab', 'Fiber Optics Lab', 'Antenna Lab'], desc: 'Signal processing, fiber optics, mobile communication and antenna systems.' },
   { name: 'Construction Technology', short: 'CoT', Icon: Building, color: '#06B6D4', bg: 'rgba(6,182,212,0.08)', seats: 50, shifts: 1, labs: ['Construction Lab', 'Materials Lab', 'Workshop'], desc: 'Building construction, project planning, estimation and site management.' },
 ];
@@ -124,6 +126,7 @@ const GALLERY_IMGS = [
 /* ── Page ───────────────────────────────────────────────────────────────────── */
 export default function LandingPage() {
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   // Parallax hero
   const bgRef = useRef(null);
@@ -153,21 +156,21 @@ export default function LandingPage() {
           </div>
 
           <h1 className="pub-hero-title">
-            Tangail<br />
-            <span>Polytechnic</span><br />
-            Institute
+            {t('landing.heroTitle').split(' ')[0]}<br />
+            <span>{t('landing.heroTitle').split(' ').slice(1, -1).join(' ')}</span><br />
+            {t('landing.heroTitle').split(' ').slice(-1)}
           </h1>
 
           <p className="pub-hero-sub">
-            The official digital campus for students, faculty, and administration of টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট — under the Directorate of Technical Education.
+            {t('landing.heroSub')}
           </p>
 
           <div className="pub-hero-actions">
             <button className="pub-btn-primary" onClick={() => navigate('/login')}>
-              Access Portal <ArrowRight size={16} />
+              {t('nav.login')} <ArrowRight size={16} />
             </button>
             <a className="pub-btn-ghost" href="https://tangail.polytech.gov.bd" target="_blank" rel="noopener noreferrer">
-              <ExternalLink size={15} /> Official Website
+              <ExternalLink size={15} /> {t('nav.official')}
             </a>
           </div>
         </div>
@@ -183,8 +186,8 @@ export default function LandingPage() {
       <div className="pub-stats-row">
         {[
           { v: 2500, s: '+', l: 'Students Enrolled' },
-          { v: 120, s: '+', l: 'Faculty & Staff' },
-          { v: 6, s: '', l: 'Diploma Departments' },
+          { v: 120, s: '+', l: t('nav.faculty') },
+          { v: 7, s: '', l: t('landing.stats.depts') },
           { v: 34, s: ' yrs', l: 'Of Excellence' },
         ].map((s, i) => (
           <div key={i} className="pub-stat-cell">
@@ -225,10 +228,10 @@ export default function LandingPage() {
       <section className="pub-section pub-section-subtle">
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <Reveal>
-            <p className="pub-eyebrow">Academics</p>
-            <h2 className="pub-headline">6 Diploma Programs</h2>
+            <p className="pub-eyebrow">{t('nav.academics')}</p>
+            <h2 className="pub-headline">{t('landing.programs')}</h2>
             <p className="pub-subtext" style={{ marginBottom: '3.5rem' }}>
-              All programs run under BTEB curriculum — 4-year Diploma-in-Engineering with practical lab components and industry attachment.
+              {t('landing.programsSub')}
             </p>
           </Reveal>
 
@@ -278,8 +281,8 @@ export default function LandingPage() {
               {/* Card */}
               <div style={{ width: '200px' }}>
                 <MagneticCard style={{ padding: '1.5rem', textAlign: 'center' }}>
-                  <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1rem' }}>
-                    <Users size={28} color="var(--p-muted)" strokeWidth={1.5} />
+                  <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', overflow: 'hidden', margin: '0 auto 1rem' }}>
+                    <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7fa6781c75fe44758cb8415e187f2f1b.jpg" alt="Md. Mosharraf Hossain" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                   </div>
                   <div style={{ fontFamily: "'Plus Jakarta Sans',sans-serif", fontSize: '0.9375rem', fontWeight: 700, color: 'var(--p-text)', letterSpacing: '-0.01em' }}>Md. Mosharraf Hossain</div>
                   <div style={{ fontSize: '0.75rem', color: 'var(--p-muted)', marginTop: '4px' }}>Principal (অধ্যক্ষ)</div>
@@ -298,7 +301,7 @@ export default function LandingPage() {
                 <h2 className="pub-headline">A Message of Welcome</h2>
                 {[
                   'Tangail Polytechnic Institute has been shaping the technical workforce of Bangladesh since 1991. Our mission is to provide quality technical education that is both theoretically sound and practically relevant.',
-                  'We offer six diploma programs aligned with the BTEB curriculum, supported by modern laboratories, dedicated teachers, and a structured academic environment that prepares graduates for the global marketplace.',
+                  'We offer seven diploma programs aligned with the BTEB curriculum, supported by modern laboratories, dedicated teachers, and a structured academic environment that prepares graduates for the global marketplace.',
                   'The Connect Campus portal is our step towards bringing all academic services — results, routines, communication — into one unified digital platform for our entire community.',
                 ].map((t, i) => (
                   <p key={i} style={{ fontSize: '0.9375rem', color: 'var(--p-subtle)', lineHeight: 1.8, marginBottom: '0.875rem', maxWidth: '68ch' }}>{t}</p>

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
 import { Monitor, Zap, Building, HardHat, Wifi, Users, Globe, ArrowRight, ExternalLink, CheckCircle } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 /* ── Reveal ─────────────────────────────────────────────────────────────────── */
 function Reveal({ children, delay = 0, style = {} }) {
@@ -63,7 +64,7 @@ const MILESTONES = [
   { y: '1991', t: 'Establishment', d: 'Founded with 40 students in Diploma-in-Engineering in Electrical Technology under the Directorate of Technical Education, Government of Bangladesh.' },
   { y: '1994', t: 'Civil & Mechanical Added', d: 'Civil Technology and Mechanical Technology departments were introduced, expanding capacity to serve more students across the region.' },
   { y: '1997', t: 'Computer Science & Technology', d: 'The CST department was launched — marking TPI\'s entry into the digital age of technical education.' },
-  { y: '2005', t: 'Telecommunication & Construction', d: 'Two additional departments completing the current set of six diploma programs.' },
+  { y: '2005', t: 'Telecommunication & Construction', d: 'Two additional departments completing the current set of seven diploma programs.' },
   { y: '2010', t: 'Infrastructure Expansion', d: 'Major campus development — new laboratories, workshops, a central library, and dedicated buildings per department.' },
   { y: '2024', t: 'Connect Campus Launched', d: 'Digital campus management platform introduced to unify academic records, communication, and administrative services.' },
 ];
@@ -73,6 +74,7 @@ const DEPTS = [
   { name: 'Electrical Technology', short: 'EET', Icon: Zap, color: '#F59E0B', bg: 'rgba(245,158,11,0.08)', seats: 100, shifts: 2, labs: ['Electrical Machines Lab', 'Basic Electrical Lab', 'Electronics Lab', 'Power Lab'], courses: ['Circuit Analysis', 'Electrical Machines', 'Power Electronics', 'Industrial Drives', 'PLC & Automation', 'Renewable Energy'], career: 'Employment in power generation, distribution, and industrial sectors across Bangladesh and abroad.' },
   { name: 'Civil Technology', short: 'CT', Icon: Building, color: '#10B981', bg: 'rgba(16,185,129,0.08)', seats: 100, shifts: 2, labs: ['Surveying Lab', 'Concrete Lab', 'Soil Testing Lab', 'Drawing Room'], courses: ['Structural Engineering', 'Surveying', 'Soil Mechanics', 'Construction Mgmt', 'Estimation', 'Environmental Eng.'], career: 'Sub-Assistant Engineer in LGED, Roads & Highways, PWD; construction project management in private sector.' },
   { name: 'Mechanical Technology', short: 'MT', Icon: HardHat, color: '#EF4444', bg: 'rgba(239,68,68,0.08)', seats: 100, shifts: 2, labs: ['Machine Shop', 'Welding Shop', 'Fitting Shop', 'Automotive Lab'], courses: ['Engineering Drawing', 'Applied Mechanics', 'Thermodynamics', 'Manufacturing', 'Machine Design', 'Fluid Mechanics'], career: 'Employment in garments, shipbuilding, automobile sector, and manufacturing plants locally and abroad.' },
+  { name: 'Electronics Technology', short: 'ET', Icon: Zap, color: '#F43F5E', bg: 'rgba(244,63,94,0.08)', seats: 50, shifts: 1, labs: ['Analog & Digital Electronics', 'Microprocessor Lab', 'Communication Systems', 'Consumer Electronics'], courses: ['Electronic Devices', 'Digital Electronics', 'Microcontroller', 'Embedded Systems', 'Power Electronics'], career: 'Consumer electronics repair, embedded systems developer, hardware testing engineer.' },
   { name: 'Telecommunication Technology', short: 'TT', Icon: Wifi, color: '#8B5CF6', bg: 'rgba(139,92,246,0.08)', seats: 50, shifts: 1, labs: ['Telecom Lab', 'Fiber Optics Lab', 'Antenna Lab'], courses: ['Signal Processing', 'Fiber Optics', 'Mobile Communication', 'Antenna Theory', 'Network Protocols', 'Satellite Comms'], career: 'Employment in telecom companies — Grameenphone, Robi, Banglalink, BTCL and international telecom sectors.' },
   { name: 'Construction Technology', short: 'CoT', Icon: Building, color: '#06B6D4', bg: 'rgba(6,182,212,0.08)', seats: 50, shifts: 1, labs: ['Construction Lab', 'Materials Lab', 'Workshop'], courses: ['Building Construction', 'Project Planning', 'Material Science', 'Estimation', 'Safety Mgmt', 'CAD for Construction'], career: 'Site engineer and project coordinator roles in construction companies and real estate developers.' },
 ];
@@ -81,6 +83,7 @@ const DEPTS = [
 export default function AboutPage() {
   const navigate = useNavigate();
   const [activeDept, setActiveDept] = useState(0);
+  const { t } = useTranslation();
 
   const bgRef = useRef(null);
   useEffect(() => {
@@ -106,14 +109,14 @@ export default function AboutPage() {
             <span style={{ width: '5px', height: '5px', borderRadius: '50%', background: 'var(--p-gold)', flexShrink: 0 }} />
             Tangail Polytechnic Institute · Est. 1991
           </div>
-          <h1 className="pub-hero-title" style={{ fontSize: 'clamp(2.25rem,5vw,3.75rem)' }}>About the Institute</h1>
-          <p className="pub-hero-sub">Over three decades of technical excellence — টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট.</p>
+          <h1 className="pub-hero-title" style={{ fontSize: 'clamp(2.25rem,5vw,3.75rem)' }}>{t('about.heroTitle')}</h1>
+          <p className="pub-hero-sub">{t('about.heroSub')}</p>
         </div>
       </section>
 
       {/* ── QUICK FACTS ── */}
       <div className="pub-stats-row">
-        {[['1991', 'Est.'], ['6', 'Departments'], ['BTEB', 'Board'], ['4 Yrs', 'Duration'], ['2', 'Shifts/Dept']].map(([v, l], i) => (
+        {[['1991', t('landing.stats.est')], ['7', t('landing.stats.depts')], ['BTEB', t('landing.stats.board')], ['4 Yrs', t('landing.stats.duration')], ['2', 'Shifts/Dept']].map(([v, l], i) => (
           <div key={i} className="pub-stat-cell" style={{ borderRight: i < 4 ? '1px solid var(--p-border)' : 'none' }}>
             <div className="pub-stat-number" style={{ fontSize: '1.75rem' }}>{v}</div>
             <div className="pub-stat-label">{l}</div>
@@ -130,14 +133,14 @@ export default function AboutPage() {
             </div>
           </Reveal>
           <Reveal delay={120} style={{ flex: '1 1 360px' }}>
-            <p className="pub-eyebrow">Introduction</p>
-            <h2 className="pub-headline">টাঙ্গাইল পলিটেকনিক ইনস্টিটিউট</h2>
+            <p className="pub-eyebrow">{t('about.introEyebrow')}</p>
+            <h2 className="pub-headline">{t('about.introTitle')}</h2>
             {[
-              'Tangail Polytechnic Institute is a government polytechnic located in Tangail Sadar, Dhaka Division, Bangladesh. It operates under the Directorate of Technical Education, Ministry of Education.',
-              'Founded in 1991 with 40 students in Electrical Technology, the institute expanded significantly over the following decade, adding Computer Science, Civil, Mechanical, Telecommunication, and Construction departments.',
-              'All programs are conducted under the Bangladesh Technical Education Board (BTEB) — a 4-year, 8-semester diploma with practical laboratory components and industrial attachment.',
-            ].map((t, i) => (
-              <p key={i} style={{ fontSize: '0.9375rem', color: 'var(--p-subtle)', lineHeight: 1.8, marginBottom: '0.875rem', maxWidth: '52ch' }}>{t}</p>
+              t('about.intro1'),
+              t('about.intro2'),
+              t('about.intro3'),
+            ].map((text, i) => (
+              <p key={i} style={{ fontSize: '0.9375rem', color: 'var(--p-subtle)', lineHeight: 1.8, marginBottom: '0.875rem', maxWidth: '52ch' }}>{text}</p>
             ))}
           </Reveal>
         </div>
@@ -182,8 +185,8 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={80}>
             <MagneticCard style={{ padding: '2rem', display: 'flex', flexWrap: 'wrap', gap: '1.75rem', alignItems: 'center' }}>
-              <div style={{ width: '72px', height: '72px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                <Users size={26} color="var(--p-muted)" strokeWidth={1.5} />
+              <div style={{ width: '72px', height: '72px', borderRadius: '50%', background: 'var(--p-surface-3)', border: '2px solid var(--p-border)', overflow: 'hidden', flexShrink: 0 }}>
+                <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tangail-polytech/2024/12/7fa6781c75fe44758cb8415e187f2f1b.jpg" alt="Md. Mosharraf Hossain" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </div>
               <div style={{ flex: 1 }}>
                 <div style={{ fontFamily: "'Plus Jakarta Sans',sans-serif", fontSize: '1.125rem', fontWeight: 700, color: 'var(--p-text)', letterSpacing: '-0.01em' }}>Md. Mosharraf Hossain</div>

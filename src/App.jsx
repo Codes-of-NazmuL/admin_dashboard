@@ -11,11 +11,16 @@ import ManageSchedules from './pages/ManageSchedules';
 import ManageExamSeats from './pages/ManageExamSeats';
 import ManageResults from './pages/ManageResults';
 import ManageChatGroups from './pages/ManageChatGroups';
+import ServerLogs from './pages/ServerLogs';
 
 import PublicLayout from './pages/public/PublicLayout';
 import LandingPage from './pages/public/LandingPage';
 import AboutPage from './pages/public/AboutPage';
 import ContactPage from './pages/public/ContactPage';
+import DynamicScrapedPage from './pages/public/DynamicScrapedPage';
+import FacultyDirectory from './pages/public/FacultyDirectory';
+import DepartmentsIndex from './pages/public/DepartmentsIndex';
+import DepartmentDetails from './pages/public/DepartmentDetails';
 
 function App() {
   return (
@@ -25,7 +30,12 @@ function App() {
         <Route path="/" element={<PublicLayout />}>
           <Route index element={<LandingPage />} />
           <Route path="about" element={<AboutPage />} />
+          <Route path="about/faculty" element={<FacultyDirectory />} />
+          <Route path="about/officers" element={<FacultyDirectory />} />
+          <Route path="academics/departments" element={<DepartmentsIndex />} />
+          <Route path="academics/departments/:deptId" element={<DepartmentDetails />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="*" element={<DynamicScrapedPage />} />
         </Route>
 
         <Route path="/dashboard" element={<DashboardLayout />}>
@@ -38,6 +48,7 @@ function App() {
           <Route path="exam-seats" element={<ManageExamSeats />} />
           <Route path="results" element={<ManageResults />} />
           <Route path="chat-groups" element={<ManageChatGroups />} />
+          <Route path="logs" element={<ServerLogs />} />
           <Route path="settings" element={<Settings />} />
         </Route>
       </Routes>
